@@ -11,3 +11,6 @@ How to Directly Program
 
 Community Forum
 * http://www.esp8266.com/index.php
+
+ESP_WiFiSwitch
+* https://github.com/biohazardxxx/ESP_WiFiSwitch

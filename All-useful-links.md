@@ -5,7 +5,7 @@
 
 ### to check
 * [nfc module example](http://www.elechouse.com/elechouse/index.php?main_page=product_info&cPath=90_93&products_id=2242)
-
+* [more interresting](http://www.ebay.fr/itm/NXP-PN532-NFC-RFID-Module-V3-Kits-Reader-Writer-For-Arduino-Android-Phone-/311005959514?hash=item486966555a)
 # Software links:
 
 How to Directly Program
